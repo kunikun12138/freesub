@@ -16,18 +16,18 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 82.118.22.161
+  server: lesson1.schoolpizorbz.xyz
   port: 443
   udp: true
   type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: d14566fcec627162
+  servername: lesson1.schoolpizorbz.xyz
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   server: lesson14.schoolpizorbz.xyz
   port: 443
@@ -42,18 +42,18 @@ proxies:
   servername: lesson14.schoolpizorbz.xyz
   client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: lesson1.schoolpizorbz.xyz
+  server: 82.118.22.161
   port: 443
   udp: true
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
-    short-id: d14566fcec627162
-  servername: lesson1.schoolpizorbz.xyz
-  client-fingerprint: firefox
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

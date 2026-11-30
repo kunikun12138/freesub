@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
-  server: 83.141.91.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o
-    short-id: 1ef51449
-  servername: addons.mozilla.org
-  client-fingerprint: edge
-- name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
   server: 83.141.91.113
   port: 443
   udp: true
@@ -30,8 +17,8 @@ proxies:
     short-id: 388b930d
   servername: addons.mozilla.org
   client-fingerprint: edge
-- name: 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
-  server: 83.141.74.58
+- name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
+  server: 83.141.91.114
   port: 443
   udp: true
   type: vless
@@ -39,8 +26,8 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4
-    short-id: c4e18b88
+    public-key: PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o
+    short-id: 1ef51449
   servername: addons.mozilla.org
   client-fingerprint: edge
 proxy-groups:
@@ -50,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
-  - 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
-  - 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
 rules:
 - MATCH,PROXIES
