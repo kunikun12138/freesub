@@ -5,12 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
-  server: 185.135.86.175
-  port: 9007
+  server: 31.58.171.115
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
+  type: hysteria2
+  password: yRty8lNKfoHi9ASEcv9wWN52vchlUmi4DwhV3nLLk5E
+  sni: 31.58.171.115
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: u7O1AmeRcR_oogJzlY3HnVddMwdx-0oo
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   server: 195.123.213.28
   port: 443

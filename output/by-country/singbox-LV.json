@@ -4,12 +4,23 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe",
-      "server": "185.135.86.175",
-      "server_port": 9007,
-      "method": "aes-256-cfb",
-      "password": "kSPmvwdFzGMMW5pY"
+      "server": "31.58.171.115",
+      "server_port": 443,
+      "password": "yRty8lNKfoHi9ASEcv9wWN52vchlUmi4DwhV3nLLk5E",
+      "tls": {
+        "enabled": true,
+        "server_name": "31.58.171.115",
+        "insecure": true,
+        "alpn": [
+          "h3"
+        ]
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "u7O1AmeRcR_oogJzlY3HnVddMwdx-0oo"
+      }
     },
     {
       "type": "vless",
