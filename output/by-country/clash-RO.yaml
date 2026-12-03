@@ -17,30 +17,17 @@ proxies:
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇷🇴 罗马尼亚 (Romania) 02 - xiaohe
-  server: 195.137.226.81
-  port: 2087
-  udp: true
-  type: trojan
-  password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
-  sni: gtavi.xelviro.ir
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wss
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇴 罗马尼亚 (Romania) 01 - xiaohe
-  - 🇷🇴 罗马尼亚 (Romania) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇴 罗马尼亚 (Romania) 01 - xiaohe
-  - 🇷🇴 罗马尼亚 (Romania) 02 - xiaohe
 rules:
 - MATCH,PROXIES
