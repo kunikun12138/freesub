@@ -22,7 +22,7 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https%253a",
+        "server_name": "https%25253a",
         "insecure": true
       }
     },
@@ -34,7 +34,7 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.com",
+        "server_name": "google.com",
         "insecure": true
       }
     },
