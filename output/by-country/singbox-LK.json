@@ -6,20 +6,7 @@
     {
       "type": "vless",
       "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 01 - xiaohe",
-      "server": "104.20.5.134",
-      "server_port": 8080,
-      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "free.nadun.store"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 02 - xiaohe",
-      "server": "170.114.45.6",
+      "server": "170.114.46.6",
       "server_port": 80,
       "uuid": "674a9b19-5c04-4041-a453-135d41eb8aae",
       "transport": {
@@ -27,6 +14,19 @@
         "path": "/@Mr_crazy_Heart_Hacker",
         "headers": {
           "Host": "lk-free.crazyhearthacker.store"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 02 - xiaohe",
+      "server": "104.26.12.31",
+      "server_port": 8080,
+      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "free.nadun.store"
         }
       }
     },
