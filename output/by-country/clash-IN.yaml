@@ -17,7 +17,7 @@ proxies:
   servername: www.apple.com
   client-fingerprint: firefox
 - name: 🇮🇳 印度 (India) 02 - xiaohe
-  server: in.smrtai.top
+  server: 178.212.35.198
   port: 443
   udp: true
   type: vless
@@ -29,6 +29,18 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 03 - xiaohe
+  server: img2.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: img2.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇮🇳 印度 (India) 04 - xiaohe
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -39,34 +51,19 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 04 - xiaohe
-  server: wallweb-f078.shipzo.tech
-  port: 443
-  udp: true
-  type: vless
-  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
-  tls: true
-  servername: wallweb-f078.shipzo.tech
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: wallweb-f078.shipzo.tech
 - name: 🇮🇳 印度 (India) 05 - xiaohe
-  server: img2.plumstatic.com
-  port: 443
+  server: 152.67.8.205
+  port: 80
   udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: img2.plumstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
-    path: /ws
+    path: /
+    headers:
+      Host: 152.67.8.205
 proxy-groups:
 - name: PROXIES
   type: select
