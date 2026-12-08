@@ -30,54 +30,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  server: 45.158.185.170
-  port: 443
-  udp: true
-  type: vless
-  uuid: d7ab345b-c269-4add-812d-d63d6a6642df
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
-  servername: pl3.omgcloud.ru
-  client-fingerprint: edge
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  server: 37.203.209.26
-  port: 443
-  udp: true
-  type: vless
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  tls: true
-  servername: aiyawoqushangtoule.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  server: da1c91t.es2.hopnode.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
-  server: 156.226.174.41
-  port: 3232
-  udp: true
-  type: trojan
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  sni: t29.emnode.top
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -85,10 +37,6 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,9 +44,5 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
 rules:
 - MATCH,PROXIES
