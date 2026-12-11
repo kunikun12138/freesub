@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
-  server: 87.76.164.4
+- name: 🇨🇿 捷克 (Czech) 01 - xiaohe
+  server: mcus.67resserv67.info
   port: 443
   udp: true
   type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE
-    short-id: f88163fb9c4da491
-  servername: lv-outgress.cdn.msemse.ru
+    public-key: kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24
+    short-id: 29455a3a790acbd0
+  servername: mcus.67resserv67.info
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 01 - xiaohe
 rules:
 - MATCH,PROXIES
