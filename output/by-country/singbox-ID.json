@@ -4,23 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe",
-      "server": "89.35.14.41",
+      "type": "trojan",
+      "tag": "🇮🇩 印尼 (Indonesia) 01 - xiaohe",
+      "server": "170.114.46.6",
       "server_port": 443,
-      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "password": "4d14d439-4f2e-4b71-a0e2-b49ed44c9396",
       "tls": {
         "enabled": true,
-        "server_name": "feeds-k8uw.sagereef.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "server_name": "support.nathaya.web.id",
+        "insecure": false
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "mobile.api.Event"
+        "type": "ws",
+        "path": "/trojan-ws",
+        "headers": {
+          "Host": "id2.nathaya.web.id"
+        }
       }
     },
     {
@@ -28,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

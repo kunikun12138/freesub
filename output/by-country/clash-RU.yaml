@@ -5,26 +5,46 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 222.167.237.236
+  server: 222.167.237.177
   port: 443
   udp: true
   type: vless
-  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
+  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
   tls: true
-  servername: tansy-crest.cdn.cachefleet.com
+  servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 86851c9f1da3ba07
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 130.49.189.27
+  port: 443
+  udp: true
+  type: vless
+  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
+  tls: true
+  reality-opts:
+    public-key: Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0
+    short-id: 09487e55
+  servername: dji.com
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: 3fa1cdac1830d911
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 103.88.243.142
-  port: 11592
+    grpc-service-name: grpc
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 109.248.59.57
+  port: 9444
   udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: 103.88.243.142
-  skip-cert-verify: true
+  type: vless
+  uuid: 7ac9ebfc-2c32-4087-ab11-8728d2b004f9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: htINA4Zb6S3P27PI8IJDwIm9FvB9ooasZY7sKLFdmRY
+    short-id: 4d5a8177213c0979
+  servername: www.samsung.com
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +52,7 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -39,5 +60,6 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
