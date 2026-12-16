@@ -10,19 +10,32 @@ proxies:
   udp: true
   type: trojan
   password: 38208e6f-9957-403d-a363-ab64e9664262
-  sni: www.biliimg.com
+  sni: op.bcv1.com
   skip-cert-verify: true
+- name: 🇵🇭 菲律宾 (Philippines) 02 - xiaohe
+  server: 217.119.143.10
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇵🇭 菲律宾 (Philippines) 01 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇭 菲律宾 (Philippines) 01 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 02 - xiaohe
 rules:
 - MATCH,PROXIES

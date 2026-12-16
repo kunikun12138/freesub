@@ -6,25 +6,17 @@
     {
       "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe",
-      "server": "31.76.65.94",
-      "server_port": 2087,
-      "uuid": "0184af68-7642-4420-8bf3-ddecc3cdf5d7",
+      "server": "38.107.234.57",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
       "tls": {
         "enabled": true,
-        "server_name": "ed-ru3.edgehubnet.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "hfEmB3CU_sXT3lIdHhAh83Gmb6pUo7qxwzY7iomDjTA",
-          "short_id": "472dd1efd5e593e6"
-        }
+        "server_name": "3h-kazakhstan1.09vpn.com",
+        "insecure": false
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
+        "type": "ws",
+        "path": "/vless/"
       }
     },
     {
