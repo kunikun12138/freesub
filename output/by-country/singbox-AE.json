@@ -22,27 +22,6 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 03 - xiaohe",
-      "server": "31.58.212.10",
-      "server_port": 443,
-      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "eng.milas.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
-          "short_id": "4fa44664f6a566d3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 04 - xiaohe",
       "server": "31.58.212.162",
       "server_port": 443,
       "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
@@ -63,8 +42,29 @@
     },
     {
       "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 04 - xiaohe",
+      "server": "31.58.212.10",
+      "server_port": 443,
+      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "eng.milas.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 05 - xiaohe",
-      "server": "217.60.132.14",
+      "server": "217.60.132.11",
       "server_port": 443,
       "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
       "flow": "xtls-rprx-vision",
@@ -73,7 +73,7 @@
         "server_name": "fra.milas.top",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -85,7 +85,7 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 06 - xiaohe",
-      "server": "217.60.132.11",
+      "server": "217.60.132.14",
       "server_port": 443,
       "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
       "flow": "xtls-rprx-vision",
