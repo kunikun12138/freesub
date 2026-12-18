@@ -16,11 +16,14 @@
       "tag": "🇵🇱 波兰 (Poland) 02 - xiaohe",
       "server": "144.31.171.1",
       "server_port": 443,
-      "uuid": "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f",
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
       "tls": {
         "enabled": true,
         "server_name": "pl2.omgcloud.ru",
-        "insecure": false
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
       },
       "transport": {
         "type": "grpc"
