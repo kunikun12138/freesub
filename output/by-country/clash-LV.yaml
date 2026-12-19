@@ -40,17 +40,13 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  server: 82.24.145.222
-  port: 443
+  server: 104.165.205.42
+  port: 8443
   udp: true
-  type: vless
-  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
-  tls: true
-  reality-opts:
-    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
-    short-id: 0b33dbeefa773325
-  servername: e842det.lv1.hopnode.icu
-  client-fingerprint: firefox
+  type: hysteria2
+  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+  sni: speedtestmark.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
