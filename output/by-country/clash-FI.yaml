@@ -18,7 +18,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 107.149.35.6
+  server: 107.149.35.15
   port: 11371
   udp: true
   type: vmess
