@@ -4,20 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "168.222.66.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "144.225.242.98",
+      "server_port": 38199,
+      "uuid": "bb8ace6a-a3ed-4f85-b507-147476c312e0",
+      "security": "auto",
+      "transport": {
+        "type": "grpc"
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "168.222.66.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "185.255.94.206",
+      "server_port": 64208,
+      "uuid": "73b02ddf-75c5-4692-86b0-3255375bd938",
+      "security": "auto",
+      "transport": {
+        "type": "grpc"
+      }
     },
     {
       "type": "vmess",
