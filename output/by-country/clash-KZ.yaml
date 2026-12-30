@@ -25,7 +25,7 @@ proxies:
   tls: true
   servername: kz1.yndx-game.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
