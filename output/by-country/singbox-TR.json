@@ -4,15 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "144.225.242.98",
-      "server_port": 38199,
-      "uuid": "bb8ace6a-a3ed-4f85-b507-147476c312e0",
-      "security": "auto",
-      "transport": {
-        "type": "grpc"
-      }
+      "server": "168.222.66.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
