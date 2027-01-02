@@ -20,16 +20,24 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 03 - xiaohe",
-      "server": "178.95.224.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "151.115.90.20",
+      "server_port": 7362,
+      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "sitvh.info",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM",
+          "short_id": "8c01e365"
+        }
       }
     },
     {
@@ -61,15 +69,14 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
       "tag": "🇵🇱 波兰 (Poland) 06 - xiaohe",
-      "server": "178.95.224.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "45.198.0.147",
+      "server_port": 443,
+      "password": "8e45bf00-1479-42fc-93b4-2afea7940557",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "pl.sk33t.lol",
         "insecure": false
       }
     },
@@ -97,6 +104,74 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 08 - xiaohe",
+      "server": "151.115.96.26",
+      "server_port": 7252,
+      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "odiome.biz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM",
+          "short_id": "8c01e365"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇱 波兰 (Poland) 09 - xiaohe",
+      "server": "178.95.224.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇱 波兰 (Poland) 10 - xiaohe",
+      "server": "178.95.224.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 11 - xiaohe",
+      "server": "plcdn-a1.msemse.ru",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "plcdn-a1.msemse.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA",
+          "short_id": "58b281371fb21d07"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 12 - xiaohe",
       "server": "82.41.188.67",
       "server_port": 443,
       "uuid": "97095dcd-28c1-40c6-be6f-aa1679119586",
@@ -115,40 +190,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇵🇱 波兰 (Poland) 09 - xiaohe",
-      "server": "178.95.224.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 10 - xiaohe",
-      "server": "151.115.90.20",
-      "server_port": 7362,
-      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "sitvh.info",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM",
-          "short_id": "8c01e365"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -162,7 +203,9 @@
         "🇵🇱 波兰 (Poland) 07 - xiaohe",
         "🇵🇱 波兰 (Poland) 08 - xiaohe",
         "🇵🇱 波兰 (Poland) 09 - xiaohe",
-        "🇵🇱 波兰 (Poland) 10 - xiaohe"
+        "🇵🇱 波兰 (Poland) 10 - xiaohe",
+        "🇵🇱 波兰 (Poland) 11 - xiaohe",
+        "🇵🇱 波兰 (Poland) 12 - xiaohe"
       ]
     },
     {
@@ -178,7 +221,9 @@
         "🇵🇱 波兰 (Poland) 07 - xiaohe",
         "🇵🇱 波兰 (Poland) 08 - xiaohe",
         "🇵🇱 波兰 (Poland) 09 - xiaohe",
-        "🇵🇱 波兰 (Poland) 10 - xiaohe"
+        "🇵🇱 波兰 (Poland) 10 - xiaohe",
+        "🇵🇱 波兰 (Poland) 11 - xiaohe",
+        "🇵🇱 波兰 (Poland) 12 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

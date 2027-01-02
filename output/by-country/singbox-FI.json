@@ -25,22 +25,9 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 02 - xiaohe",
-      "server": "107.149.35.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 - xiaohe",
-      "server": "fi-outgress.cdn.msemse.ru",
+      "tag": "🇫🇮 芬兰 (Finland) 02 - xiaohe",
+      "server": "144.31.150.26",
       "server_port": 443,
       "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "flow": "xtls-rprx-vision",
@@ -56,6 +43,19 @@
           "public_key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
           "short_id": "56cf3d9448b626bf"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇮 芬兰 (Finland) 03 - xiaohe",
+      "server": "107.149.35.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {

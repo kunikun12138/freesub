@@ -12,78 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 02 - xiaohe",
-      "server": "151.245.149.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 03 - xiaohe",
-      "server": "149.33.28.231",
-      "server_port": 443,
-      "uuid": "c2b8afb8-4421-4dd6-acc4-4000d6a9378d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU",
-          "short_id": "6a6680c01e3f601a"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 04 - xiaohe",
-      "server": "151.245.149.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 05 - xiaohe",
-      "server": "3.10.88.113",
-      "server_port": 443,
-      "uuid": "dc928b4f-eb57-4323-922f-431402cfb5b6",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws22-55f9.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 06 - xiaohe",
       "server": "34.255.236.200",
       "server_port": 443,
       "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
@@ -108,6 +38,63 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 03 - xiaohe",
+      "server": "149.33.28.231",
+      "server_port": 443,
+      "uuid": "c2b8afb8-4421-4dd6-acc4-4000d6a9378d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU",
+          "short_id": "6a6680c01e3f601a"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 04 - xiaohe",
+      "server": "3.10.88.113",
+      "server_port": 443,
+      "uuid": "dc928b4f-eb57-4323-922f-431402cfb5b6",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws22-55f9.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 05 - xiaohe",
+      "server": "151.245.149.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -116,8 +103,7 @@
         "🇮🇪 爱尔兰 (Ireland) 02 - xiaohe",
         "🇮🇪 爱尔兰 (Ireland) 03 - xiaohe",
         "🇮🇪 爱尔兰 (Ireland) 04 - xiaohe",
-        "🇮🇪 爱尔兰 (Ireland) 05 - xiaohe",
-        "🇮🇪 爱尔兰 (Ireland) 06 - xiaohe"
+        "🇮🇪 爱尔兰 (Ireland) 05 - xiaohe"
       ]
     },
     {
@@ -128,8 +114,7 @@
         "🇮🇪 爱尔兰 (Ireland) 02 - xiaohe",
         "🇮🇪 爱尔兰 (Ireland) 03 - xiaohe",
         "🇮🇪 爱尔兰 (Ireland) 04 - xiaohe",
-        "🇮🇪 爱尔兰 (Ireland) 05 - xiaohe",
-        "🇮🇪 爱尔兰 (Ireland) 06 - xiaohe"
+        "🇮🇪 爱尔兰 (Ireland) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
